@@ -1,0 +1,23 @@
+body{
+  font-family: Arial, sans-serif;
+  text-align:center;
+  background:#f4f4f4;
+}
+
+.game{
+  width:300px;
+  margin:80px auto;
+  padding:20px;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 0 10px gray;
+}
+
+input,button{
+  padding:8px;
+  margin:5px;
+}
+
+button{
+  cursor:pointer;
+}
